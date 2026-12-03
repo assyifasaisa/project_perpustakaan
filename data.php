@@ -49,6 +49,10 @@ $jumlah = mysqli_num_rows ($hasil);
     </style>
 </head>
 <body>
+    <form action="logout.php" method="POST" style="display:inline;"
+        onsubmit="return confirm('Yakin ingin logout?');">
+        <button type="submit">Logout</button><br><br>
+    </form>
     <table>
         <tr>
             <th>No</th>
