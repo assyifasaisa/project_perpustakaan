@@ -51,8 +51,8 @@ $jumlah = mysqli_num_rows ($hasil);
     </style>
 </head>
 <body>
-    <h1>Selamat datang <?php echo $_SESSION['username']; ?></h1>
-    <h2>Data Anggota Perpustakaan</h2>
+    <h2>Selamat datang <?php echo $_SESSION['username']; ?></h2>
+    <h3>Data Anggota Perpustakaan</h3>
     <form action="logout.php" method="POST" style="display:inline;"
         onsubmit="return confirm('Yakin ingin logout?');">
         <button type="submit">Logout</button><br><br>
