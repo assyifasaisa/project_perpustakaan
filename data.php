@@ -1,5 +1,7 @@
 <?php
+session_start();
 require_once 'koneksi.php';
+require_once 'auth.php';
 
 $sql = "select * from anggota";
 $hasil = mysqli_query ($koneksi, $sql);
@@ -49,6 +51,8 @@ $jumlah = mysqli_num_rows ($hasil);
     </style>
 </head>
 <body>
+    <h1>Selamat datang <?php echo $_SESSION['username']; ?></h1>
+    <h2>Data Anggota Perpustakaan</h2>
     <form action="logout.php" method="POST" style="display:inline;"
         onsubmit="return confirm('Yakin ingin logout?');">
         <button type="submit">Logout</button><br><br>
